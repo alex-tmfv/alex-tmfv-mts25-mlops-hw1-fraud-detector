@@ -27,7 +27,7 @@
 │   └── train_model.py    # Офлайн‑обучение модели CatBoost
 ├── train_data/
 │   └── train.csv         # Данные обучения (из Kaggle)
-├── app/                  # Логи обучения
+├── catboost_info/                  # Логи обучения
 ├── models/
 │   ├── my_catboost.cbm   # исходная модель
 │   ├── catboost.cbm      # переобученная модель
