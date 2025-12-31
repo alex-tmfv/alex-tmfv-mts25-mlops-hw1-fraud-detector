@@ -34,13 +34,6 @@ def train_model(
     learning_rate: float,
     depth: int,
 ):
-    """Offline training script.
-
-    Notes:
-    - This is NOT used by the Docker inference service.
-    - It exists to reproduce how ./models/my_catboost.cbm is obtained.
-    - It uses the SAME preprocessing code as inference (run_preproc).
-    """
 
     if not train_csv.exists():
         raise FileNotFoundError(f"Train file not found: {train_csv}")
